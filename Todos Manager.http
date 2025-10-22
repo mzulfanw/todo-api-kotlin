@@ -1,0 +1,23 @@
+### GET TODOS LIST
+GET http://0.0.0.0:8080/todos
+###
+
+
+### GET TODO BY NAME
+GET http://0.0.0.0:8080/todos/byName/cleaning
+###
+
+### GET TODO BY PRIORITY
+GET http://0.0.0.0:8080/todos/byPriority/low
+###
+
+### POST TODO
+POST http://0.0.0.0:8080/todos
+Content-Type: application/json
+
+{
+  "name": "locoss",
+  "description": "Cook the dinner",
+  "priority": "Low"
+}
+###
